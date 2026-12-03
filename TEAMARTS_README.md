@@ -1,4 +1,4 @@
-# DBZ: Supersonic Warriors 2 - EU Team Arts V1
+# DBZ: Supersonic Warriors 2 - EU Team Arts V0.2V
 
 This download contains a patch, not a Nintendo DS ROM or save file.
 Apply it to your own legally obtained, clean European ROM.
@@ -17,15 +17,15 @@ supported input. The source ROM filename does not matter, but its hash does.
 
 Use an xdelta3-compatible patcher. In a GUI such as xdelta UI:
 
-1. Patch: select DBZ_SW2_EU_TeamArts_V1.xdelta.
+1. Patch: select DBZ_SW2_EU_TeamArts_V0.2.xdelta.
 2. Source: select your clean EU .nds ROM.
-3. Output: choose a NEW file, such as DBZ_SW2_EU_TeamArts_V1.nds.
+3. Output: choose a NEW file, such as DBZ_SW2_EU_TeamArts_V0.2.nds.
 4. Apply the patch, then open the resulting ROM in your emulator.
 
 Command-line equivalent (xdelta3 must be installed):
 
 ```
-xdelta3 -d -s "clean.nds" "DBZ_SW2_EU_TeamArts_V1.xdelta" "DBZ_SW2_EU_TeamArts_V1.nds"
+xdelta3 -d -s "clean.nds" "DBZ_SW2_EU_TeamArts_V0.2.xdelta" "DBZ_SW2_EU_TeamArts_V0.2.nds"
 ```
 
 Do not overwrite your original ROM. No ROM download or save file is provided.
@@ -46,9 +46,12 @@ Do not force past checksum errors.
 
 ## What this build is
 
-The default build of the Team Arts editor: the SS Goku + SS Vegeta Soul
-Punisher cut-in, authored as data rather than hand-edited bytes.
+The default build of the Team Arts editor: the Soul Punisher Team Art,
+implemented for Goku and for SS Goku, authored as data rather than
+hand-edited bytes.
 
+- Both Goku forms are wired: Base Goku + Vegeta (gkn) and SS Goku + SS
+  Vegeta (gks), each with its own lead/partner actions and KI cost.
 - Lead timeline: 31 authored frames with pose, hold, palette and per-frame
   staging tracks; partner runs the native 15-frame fusion lead-in.
 - Shared T+1 approach action48: seven 0x03 frame-list holds plus their
