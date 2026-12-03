@@ -66,4 +66,18 @@ V0.1 build.
 - No exhaustive Story/AI/localization/multiplayer verification.
 - Earlier ROM builds and original inputs were not modified by packaging.
 
+## Separate Team Arts patch
+
+`DBZ_SW2_EU_TeamArts_V1.xdelta` also starts from the same clean EU ROM and
+rebuilds the Team Arts editor default build instead of V0.1: the SS Goku +
+SS Vegeta Soul Punisher cut-in with its 31-frame authored lead timeline, the
+native 15-frame partner lead-in, the appended action48 approach tables, the
+orb/burst stage parameters and the per-frame camera commands.
+
+- Output size: 65,373,384 bytes (trimmed)
+- Output SHA-256: `8c01bea33bb656912d7d1ec42b71de57f4420831aabe25c0758bd7c60f35896e`
+
+Read `TEAMARTS_README.md` before applying; `TEAMARTS_V1.json` records the
+patch hash and the exact round-trip result.
+
 See CREDITS.txt for attribution and existing third-party license conditions.
